@@ -56,13 +56,6 @@ dialog::backdrop{background:#24231e72}
 
 :root { --pitch-accent-soft: #eaf0ea; --pitch-nav-height: 66px; }
 .slide { min-height: calc(100dvh - var(--pitch-nav-height)); }
-.cover { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 78px); }
-.cover h1 { font-size: clamp(46px, 8.5vw, 128px); }
-.cover .card { padding: clamp(18px, 2.5vw, 38px); }
-.demo-steps { padding: 0; margin: 14px 0 0; list-style: none; }
-.demo-steps li { border-top: 1px solid var(--line); padding: 9px 0; color: var(--muted); }
-.cover .cta { color: var(--bg); background: var(--mint); }
-.cover .cta:hover { color: var(--mint); background: var(--pitch-accent-soft); }
 .grid .card li + li { margin-top: .4em; }
 .evaluation-slide .example { margin: 16px 0 0; font-size: clamp(16px, 1.5vw, 22px); }
 .evaluation-slide h2 { margin-bottom: clamp(16px, 2.1vw, 30px); }
@@ -93,16 +86,10 @@ nav button { min-height: 44px; }
 .notes-body h3 { font-size: 1rem; margin-top: 1em; }
 .notes-body blockquote { margin: .45em 0 0; background: var(--panel); border-left: 3px solid var(--line); padding: .5em .9em; }
 .notes-close { min-height: 40px; }
-@media (max-width: 760px) {
-  .cover { grid-template-columns: 1fr; }
-  .cover h1 { font-size: clamp(44px, 12vw, 82px); }
-}
 @media (max-width: 460px) { #notes { bottom: 118px; } }
 @media print {
   .slide { min-height: 0; }
   .appendices { display: none; }
-  .cover { grid-template-columns: 1.6fr 1fr; }
-  .cover h1 { font-size: 60pt; }
 }
 
 </style>
@@ -119,12 +106,10 @@ nav button { min-height: 44px; }
       <a class="cta" id="live-demo" href="https://dongui-bogam.dongui-bogam.workers.dev/" target="_blank" rel="noopener noreferrer">실서비스 시연 시작</a>
     </div>
     <div class="card">
-      <h3>사용 대상</h3>
-      <ul class="demo-steps audience">
-        <li>신규·변경 업무의 개인정보 수집 근거를 찾는 업무 담당자</li>
-        <li>수집 근거는 알지만 동의서 작성 기준이 필요한 업무 담당자</li>
-        <li>법령 변경을 확인하고 기관의 동의서를 검토하는 개인정보 보호담당자</li>
-      </ul>
+      <h3>다양한 업무의<br>개인정보 동의서 작성 지원</h3>
+      <div class="rule">법령 후보 찾기</div>
+      <div class="rule">개인정보 항목 검토</div>
+      <div class="rule">동의서 초안 미리보기</div>
     </div>
   </div>
 </section>
