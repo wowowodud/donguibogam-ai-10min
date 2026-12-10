@@ -67,7 +67,7 @@ dialog::backdrop{background:#24231e72}
 .appendices > button.cta { margin: 0 !important; min-height: 44px; max-width: 100%; white-space: normal; }
 .appendices > button.cta:hover, nav button:not(:disabled):hover { background: var(--pitch-accent-soft); }
 nav button { min-height: 44px; }
-.context-slide { gap: clamp(12px, 1.55vw, 23px); padding-block: clamp(22px, 3.5vw, 52px); }
+.context-slide { gap: clamp(9px, 1.15vw, 17px); padding-block: clamp(18px, 2.8vh, 34px); }
 .context-slide .eyebrow, .context-slide h2 { margin: 0; }
 .context-slide h2 { font-size: clamp(29px, 4.65vw, 70px); }
 .news-cases { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(10px, 1.5vw, 24px); }
@@ -75,29 +75,22 @@ nav button { min-height: 44px; }
 .news-visual { display: flex; flex-direction: column; margin: 0; min-width: 0; }
 .news-visual img { display: block; width: 100%; height: 0; flex: 1; min-height: 98px; object-fit: cover; }
 .news-visual figcaption { padding: 4px 6px; color: var(--muted); font-size: 11px; text-align: center; }
-.news-copy { display: flex; flex-direction: column; gap: 6px; padding: clamp(11px, 1.6vw, 24px); overflow-wrap: anywhere; }
+.news-copy { display: flex; flex-direction: column; gap: 5px; padding: clamp(11px, 1.3vw, 18px); overflow-wrap: anywhere; }
 .news-case h3 { font-size: clamp(17px, 1.75vw, 25px); line-height: 1.3; }
 .news-case p { font-size: clamp(14px, 1.26vw, 18px); line-height: 1.5; }
 .news-case .case-amount { color: var(--mint); font-size: clamp(19px, 2vw, 30px); font-weight: 800; line-height: 1.25; }
 .news-case a { align-self: flex-start; margin-top: auto; padding-top: 3px; color: var(--mint); font-size: 14px; text-underline-offset: .2em; }
-.public-sector, .audience-slide, .stack-slide {
+.audience-slide, .stack-slide {
   --section-gap: clamp(12px, 1.6vw, 24px);
   --section-line: var(--line);
   --section-accent: var(--mint);
 }
-.public-sector h3 { font-size: clamp(18px, 1.9vw, 27px); }
-.sector-cases { display: grid; gap: 8px var(--section-gap); margin-top: 5px; }
-.sector-case { padding-top: 8px; border-top: 1px solid var(--section-line); }
-.sector-case h4 { margin: 0; color: var(--section-accent); font-size: clamp(15px, 1.45vw, 20px); }
-.sector-case p { margin: 3px 0; font-size: clamp(14px, 1.25vw, 18px); line-height: 1.45; }
-.sector-case a { display: inline-flex; align-items: center; min-height: 44px; color: var(--section-accent); font-size: 13px; text-underline-offset: .2em; }
 .audience-slide, .stack-slide { gap: var(--section-gap); padding-block: clamp(24px, 3.5vw, 52px); }
 .audience-slide h2, .stack-slide h2 { margin: 0; font-size: clamp(30px, 4.65vw, 70px); }
 .audience-list { display: grid; margin: 0; padding: 0; list-style: none; border-top: 2px solid var(--section-accent); }
 .audience-list li { display: grid; gap: 4px var(--section-gap); align-items: baseline; padding: clamp(13px, 1.55vw, 24px) 0; border-bottom: 1px solid var(--section-line); }
 .audience-list h3 { color: var(--section-accent); font-size: clamp(19px, 2.15vw, 31px); line-height: 1.25; }
 .audience-list p { font-size: clamp(15px, 1.48vw, 21px); }
-.audience-list .audience-example { margin-top: 3px; color: var(--muted); font-size: clamp(14px, 1.22vw, 18px); }
 .stack-layout { display: grid; gap: var(--section-gap); }
 .stack-runtime { display: grid; align-content: center; gap: 8px; padding: clamp(16px, 2.2vw, 34px); border-radius: 8px; background: var(--section-accent); color: var(--bg); }
 .stack-runtime .stack-label { color: inherit; }
@@ -114,7 +107,7 @@ nav button { min-height: 44px; }
   .stack-tools { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 761px) {
-  .sector-cases { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .news-cases { grid-auto-rows: 1fr; }
 }
 @media (min-width: 901px) {
   .stack-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr); }
@@ -180,46 +173,46 @@ nav button { min-height: 44px; }
         <a href="https://www.the-today.com/news/articleView.html?idxno=93633" target="_blank" rel="noopener noreferrer">더투데이 · 2026. 11. 16.</a>
       </div>
     </article>
-  </div>
-  <section class="public-sector" aria-labelledby="public-sector-title">
-    <h3 id="public-sector-title">공공부문 사례와 제도</h3>
-    <div class="sector-cases">
-      <article class="sector-case">
-        <h4>공무원 개인 징계 · 원스트라이크 아웃</h4>
+    <article class="news-case">
+      <figure class="news-visual">
+        <img src="https://www.ddaily.co.kr/data/photos/cdn/20221252/art_1672299652.jpg" width="580" height="387" alt="개인정보보호위원회 현판" referrerpolicy="no-referrer">
+        <figcaption>사진 · 디지털데일리</figcaption>
+      </figure>
+      <div class="news-copy">
+        <h3>공무원 개인 징계</h3>
+        <p class="case-amount">원스트라이크 아웃</p>
         <p>고의 유출·부정 이용으로 중대한 피해를 일으킨 경우, 한 차례의 위반도 파면·해임 대상이 될 수 있습니다.</p>
         <a href="https://www.ddaily.co.kr/page/view/2022122916403183869" target="_blank" rel="noopener noreferrer">디지털데일리 · 2022. 12. 29.</a>
-      </article>
-      <article class="sector-case">
-        <h4>공공기관 과징금 · 8억 6,300만 원</h4>
+      </div>
+    </article>
+    <article class="news-case">
+      <figure class="news-visual">
+        <img src="https://img1.newsis.com/2026/08/27/NISI20260827_0002223460_web.jpg" width="720" height="540" alt="개인정보보호위원회 전체회의를 진행하는 송경희 위원장" referrerpolicy="no-referrer">
+        <figcaption>사진 · 개인정보위 제공</figcaption>
+      </figure>
+      <div class="news-copy">
+        <h3>공공기관 개인정보 유출</h3>
+        <p class="case-amount">과징금 8억 6,300만 원</p>
         <p>실종아동·입양인 개인정보 유출로 개인정보위는 아동권리보장원에 과징금을 부과했습니다.</p>
         <a href="https://www.newsis.com/view/NISX20260827_0003765888" target="_blank" rel="noopener noreferrer">뉴시스 · 2026. 8. 28.</a>
-      </article>
-    </div>
-  </section>
+      </div>
+    </article>
+  </div>
 </section>
 <section class="slide audience-slide" hidden aria-labelledby="audience-title">
   <h2 id="audience-title">동의보감 AI, 누가 쓰나요?</h2>
   <ul class="audience-list">
     <li>
       <h3>신규·변경 업무 담당자</h3>
-      <div>
-        <p>업무를 새로 맡거나 변경돼 개인정보 수집 근거를 먼저 찾아야 하는 분.</p>
-        <p class="audience-example">예 · 새 교육 프로그램의 신청 정보를 수집할 근거 찾기</p>
-      </div>
+      <p>새 업무를 맡거나 기존 업무가 변경되어 개인정보 수집 근거를 먼저 찾아야 하는 분.</p>
     </li>
     <li>
       <h3>동의서 작성 실무자</h3>
-      <div>
-        <p>수집 근거는 알고 있고, 업무에 맞는 동의서 양식과 작성 기준이 필요한 분.</p>
-        <p class="audience-example">예 · 교육·행사 양식에서 목적, 항목, 기간을 고쳐 초안 작성</p>
-      </div>
+      <p>수집 근거는 알고 있고, 업무에 맞는 동의서 양식과 작성 기준이 필요한 분.</p>
     </li>
     <li>
       <h3>개인정보 보호담당자</h3>
-      <div>
-        <p>법령 변경을 확인하고 기관에서 사용하는 동의서를 검토하는 분.</p>
-        <p class="audience-example">예 · 기존 기관 양식의 적용 조문과 안내 문구 점검</p>
-      </div>
+      <p>법령 변경을 확인하고 기관에서 사용하는 동의서를 검토하는 분.</p>
     </li>
   </ul>
 </section>
