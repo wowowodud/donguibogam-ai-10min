@@ -58,10 +58,22 @@ dialog::backdrop{background:#24231e72}
 :root { --pitch-accent-soft: #eaf0ea; --pitch-nav-height: 66px; }
 .slide { min-height: calc(100dvh - var(--pitch-nav-height)); }
 .grid .card li + li { margin-top: .4em; }
-.evaluation-slide .example { margin: 16px 0 0; font-size: clamp(16px, 1.5vw, 22px); }
-.evaluation-slide h2 { margin-bottom: clamp(16px, 2.1vw, 30px); }
-.evaluation-number { color: var(--mint); font-size: clamp(29px, 3.3vw, 48px); font-weight: 800; line-height: 1.15; }
-.evaluation-slide .card .evaluation-number { color: var(--mint); font-size: clamp(29px, 3.3vw, 48px); }
+.evaluation-slide { gap: clamp(10px, 1.4vw, 20px); padding-block: clamp(22px, 3.5vw, 52px); }
+.evaluation-slide .eyebrow, .evaluation-slide h2 { margin: 0; }
+.evaluation-slide h2 { font-size: clamp(30px, 4.65vw, 70px); }
+.evaluation-summary { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; }
+.evaluation-number { display: block; color: var(--mint); font-size: clamp(24px, 3vw, 42px); font-weight: 800; line-height: 1.16; }
+.evaluation-method { margin-top: 4px; color: var(--muted); font-size: clamp(14px, 1.25vw, 18px); }
+.evaluation-summary .appendices { margin-top: 0; }
+.evaluation-table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: clamp(14px, 1.35vw, 20px); overflow-wrap: anywhere; }
+.evaluation-table th, .evaluation-table td { padding: clamp(6px, 1.1vw, 15px) clamp(5px, 1.15vw, 16px); border-bottom: 1px solid var(--line); text-align: left; }
+.evaluation-table thead { background: var(--panel); }
+.evaluation-table thead th:first-child { width: 33%; }
+.evaluation-table thead th:last-child { width: clamp(4.25em, 10vw, 8em); }
+.evaluation-table :is(th, td):last-child { text-align: right; }
+.evaluation-table tbody td:last-child { color: var(--mint); font-weight: 800; white-space: nowrap; }
+.evaluation-followup { display: grid; gap: 3px; color: var(--muted); font-size: clamp(14px, 1.25vw, 18px); }
+.evaluation-followup strong { color: var(--white); }
 .close-rule { border-left: 3px solid var(--mint); padding: .4em .8em; max-width: 60ch; text-wrap: pretty; }
 .appendices { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
 .appendices > button.cta { margin: 0 !important; min-height: 44px; max-width: 100%; white-space: normal; }
@@ -257,33 +269,48 @@ nav button { min-height: 44px; }
 <section class="slide evaluation-slide" hidden aria-labelledby="s2">
   <p class="eyebrow">기능 검증 · 서비스 개선</p>
   <h2 id="s2">검증 결과와 개선 현황</h2>
-  <div class="grid" style="--cols:2">
-    <article class="card">
-      <h3>기능 검증 결과</h3>
-      <p class="evaluation-number">26/30회 · 86.7%</p>
-      <p>3개 사례를 각 10회 실행해 사례별 판정 기준 충족 여부 확인</p>
-      <ul>
-        <li>기준 조문 포함 · 주민등록번호 10/10회, 민감정보 7/10회</li>
-        <li>일반 개인정보 분류 · 9/10회</li>
-      </ul>
-    </article>
-    <article class="card">
-      <h3>추가 검증이 필요한 부분</h3>
-      <ul>
-        <li>민감정보 기준 조문 누락 3회, 일반 개인정보 성명 누락 1회</li>
-        <li>업무 유형을 늘려 조문의 적용 요건과 항목 분류 재검증</li>
-        <li>실제 응답 시간과 대체 조회 경로의 복구 여부 측정</li>
-      </ul>
-    </article>
+  <div class="evaluation-summary">
+    <div>
+      <p>사례별 기준 충족률 <strong class="evaluation-number">26/30회 · 86.7%</strong></p>
+      <p class="evaluation-method">빠른 생성의 ‘AI와 대화하며 작성하기’에서 업무 사례 3개를 각 10회 실행</p>
+    </div>
+    <div class="appendices" aria-label="기능 검증 상세">
+      <button class="cta" id="verification-open" type="button" aria-haspopup="dialog" aria-controls="verification-dialog">별첨 · 회차별 검증 결과</button>
+    </div>
   </div>
-  <p class="example">개선 사항 · 기존 검색 결과 재활용 및 공식 법령 조회 실패 시 재시도·대체 경로</p>
+  <table class="evaluation-table" aria-label="사례별 적합 판정 기준과 결과">
+    <thead>
+      <tr><th scope="col">검증 사례</th><th scope="col">적합 판정 기준</th><th scope="col">결과</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">급여 지급·원천징수</th>
+        <td>국세기본법 시행령 제68조 제3항이 검색 결과에 포함</td>
+        <td>10/10회</td>
+      </tr>
+      <tr>
+        <th scope="row">지역주민 정신건강 상담</th>
+        <td>정신건강복지법 시행령 제39조가 검색 결과에 포함</td>
+        <td>7/10회</td>
+      </tr>
+      <tr>
+        <th scope="row">지역주민 정보화 교육</th>
+        <td>성명과 연락처를 모두 일반 개인정보로 분류</td>
+        <td>9/10회</td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="evaluation-followup">
+    <p><strong>미충족 4회</strong> · 민감정보 기준 조문 누락 3회, 정보화 교육 성명 누락 1회</p>
+    <p><strong>개선 사항</strong> · 기존 검색 결과 재활용, 공식 법령 조회 실패 시 재시도·대체 경로</p>
+    <p><strong>추가 검증</strong> · 업무별 조문 적용 요건과 항목 분류, 응답 시간과 대체 조회의 복구 여부</p>
+  </div>
 </section>
 <section class="slide" hidden aria-labelledby="s3">
   <p class="eyebrow">마무리</p>
   <h2 id="s3">업무 설명에서 시작해,<br>검토할 수 있는 동의서로</h2>
   <p class="sub close-rule">AI가 근거 후보를 제안하고, 서버가 공식 법령 원문을 대조합니다. 적용 여부와 최종 문서는 담당자가 결정합니다.</p>
   <div class="appendices" aria-label="별첨 자료">
-    <button class="cta" id="verification-open" type="button" aria-haspopup="dialog" aria-controls="verification-dialog">별첨 · 기능 검증 결과</button>
     <button class="cta" id="history-open" type="button" aria-haspopup="dialog" aria-controls="history">별첨 · 시스템 오류 및 해결 이력</button>
   </div>
 </section>
@@ -407,24 +434,24 @@ details p{margin-top:8px}
 &lt;main&gt;
   &lt;header class=&quot;main-header&quot;&gt;&lt;h1&gt;동의보감 AI 기능 검증 결과&lt;/h1&gt;&lt;/header&gt;
   &lt;div class=&quot;content&quot;&gt;
-    &lt;p class=&quot;intro&quot;&gt;빠른 생성 › AI와 대화하며 작성하기&lt;/p&gt;
+    &lt;p class=&quot;intro&quot;&gt;빠른 생성의 ‘AI와 대화하며 작성하기’에서 업무 사례 3개를 각 10회 실행했습니다. 아래에서 사례별 판정 기준, 회차별 결과, 테스트 입력 문구를 확인할 수 있습니다.&lt;/p&gt;
     &lt;section class=&quot;overview&quot; aria-label=&quot;테스트 요약&quot;&gt;
       &lt;div class=&quot;stat&quot;&gt;실행한 케이스&lt;strong&gt;3&lt;small&gt;/ 3개&lt;/small&gt;&lt;/strong&gt;&lt;/div&gt;
-      &lt;div class=&quot;stat&quot;&gt;실행 회차 적합률&lt;strong&gt;86.7&lt;small&gt;% (26/30회)&lt;/small&gt;&lt;/strong&gt;&lt;/div&gt;
+      &lt;div class=&quot;stat&quot;&gt;사례별 기준 충족률&lt;strong&gt;86.7&lt;small&gt;% (26/30회)&lt;/small&gt;&lt;/strong&gt;&lt;/div&gt;
     &lt;/section&gt;
     &lt;div class=&quot;panels&quot;&gt;
       &lt;section class=&quot;panel&quot; aria-labelledby=&quot;cases-title&quot;&gt;
         &lt;h3 id=&quot;cases-title&quot;&gt;케이스별 결과&lt;/h3&gt;
         &lt;div class=&quot;case-row&quot;&gt;
-          &lt;div&gt;&lt;b&gt;Case 1 · 주민등록번호&lt;/b&gt;&lt;p&gt;10회 실행 · 적합률 100% · 평균 조문 4.1개&lt;/p&gt;&lt;/div&gt;
+          &lt;div&gt;&lt;b&gt;급여 지급·원천징수&lt;/b&gt;&lt;p&gt;국세기본법 시행령 제68조 제3항 포함 · 10/10회&lt;/p&gt;&lt;/div&gt;
           &lt;button class=&quot;cta&quot; type=&quot;button&quot; data-dialog=&quot;case1&quot; aria-label=&quot;주민등록번호 상세 내역 보기&quot;&gt;상세 내역 보기&lt;/button&gt;
         &lt;/div&gt;
         &lt;div class=&quot;case-row&quot;&gt;
-          &lt;div&gt;&lt;b&gt;Case 2 · 민감정보&lt;/b&gt;&lt;p&gt;10회 실행 · 적합률 70% · 평균 조문 2.6개&lt;/p&gt;&lt;/div&gt;
+          &lt;div&gt;&lt;b&gt;지역주민 정신건강 상담&lt;/b&gt;&lt;p&gt;정신건강복지법 시행령 제39조 포함 · 7/10회&lt;/p&gt;&lt;/div&gt;
           &lt;button class=&quot;cta&quot; type=&quot;button&quot; data-dialog=&quot;case2&quot; aria-label=&quot;민감정보 상세 내역 보기&quot;&gt;상세 내역 보기&lt;/button&gt;
         &lt;/div&gt;
         &lt;div class=&quot;case-row&quot;&gt;
-          &lt;div&gt;&lt;b&gt;Case 3 · 일반 개인정보&lt;/b&gt;&lt;p&gt;10회 실행 · 분류 적합률 90%&lt;/p&gt;&lt;/div&gt;
+          &lt;div&gt;&lt;b&gt;지역주민 정보화 교육&lt;/b&gt;&lt;p&gt;성명·연락처를 모두 일반 개인정보로 분류 · 9/10회&lt;/p&gt;&lt;/div&gt;
           &lt;button class=&quot;cta&quot; type=&quot;button&quot; data-dialog=&quot;case3&quot; aria-label=&quot;일반 개인정보 상세 내역 보기&quot;&gt;상세 내역 보기&lt;/button&gt;
         &lt;/div&gt;
       &lt;/section&gt;
@@ -449,7 +476,7 @@ details p{margin-top:8px}
         &lt;/ul&gt;
       &lt;/section&gt;
     &lt;/div&gt;
-    &lt;p class=&quot;foot&quot;&gt;전체 적합률은 각 케이스 기준을 충족한 회차의 비율입니다. Case 1·2는 기준 조문 포함 여부, Case 3은 일반 개인정보 분류 정확성을 평가합니다.&lt;/p&gt;
+    &lt;p class=&quot;foot&quot;&gt;86.7%는 지정 조문 포함 여부 또는 개인정보 분류 기준을 충족한 회차의 비율입니다. 각 조문의 실제 적용 타당성과 완성된 동의서의 적법성은 별도 검토 항목입니다.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/main&gt;
 
