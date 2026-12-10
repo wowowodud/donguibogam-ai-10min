@@ -63,6 +63,11 @@ dialog::backdrop{background:#24231e72}
 .evaluation-slide h2 { font-size: clamp(30px, 4.65vw, 70px); }
 .evaluation-summary { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; }
 .evaluation-number { display: block; color: var(--mint); font-size: clamp(24px, 3vw, 42px); font-weight: 800; line-height: 1.16; }
+.evaluation-rates { display:flex; flex-wrap:wrap; gap:4px 16px; margin:6px 0 0; font-size:clamp(13px,1.2vw,16px); }
+.evaluation-rates div { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px; }
+.evaluation-rates dd { margin:0; }
+.evaluation-rates dt, .evaluation-rates span { color:var(--muted); }
+.evaluation-rates strong { color:var(--mint); }
 .evaluation-summary .appendices { margin-top: 0; }
 .evaluation-table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: clamp(14px, 1.35vw, 20px); overflow-wrap: anywhere; }
 .evaluation-table th, .evaluation-table td { padding: clamp(6px, 1.1vw, 15px) clamp(5px, 1.15vw, 16px); border-bottom: 1px solid var(--line); text-align: left; }
@@ -268,7 +273,11 @@ nav button { min-height: 44px; }
   <h2 id="s2">검증 결과와 개선 현황</h2>
   <div class="evaluation-summary">
     <div>
-      <p>총 18개 업무 검증 <strong class="evaluation-number">155회 실행 · 151회 완료</strong></p>
+      <p>총 24개 업무 검증 <strong class="evaluation-number">161회 실행 · 157회 완료</strong></p>
+      <dl class="evaluation-rates">
+        <div><dt>응답 완료율</dt><dd><strong>97.5%</strong> <span>157/161회</span></dd></div>
+        <div><dt>기준 충족률</dt><dd><strong>87.3%</strong> <span>137/157회 완료 기준</span></dd></div>
+      </dl>
     </div>
     <div class="appendices" aria-label="검증 결과와 오류 이력 별첨">
       <button class="cta" id="verification-open" type="button" aria-haspopup="dialog" aria-controls="verification-dialog">별첨 · 회차별 검증 결과</button>
@@ -395,47 +404,25 @@ th:first-child,td:first-child{text-align:left}
 strong,summary{color:var(--green)}
 summary{cursor:pointer;font-weight:700;margin-top:14px}
 summary:focus-visible{outline:2px solid var(--green);outline-offset:3px}
-.metrics h2{font-size:clamp(18px,3vw,23px);margin:0 0 10px}
-.metric-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0}
-.metric-grid &gt; div{padding:10px 12px;background:var(--wash);border:1px solid var(--line);border-radius:8px}
-.metric-grid dt{font-size:13px;color:var(--muted)}
-.metric-grid dd{margin:0;color:var(--green);font-size:clamp(24px,4vw,36px);font-weight:800;line-height:1.2;font-variant-numeric:tabular-nums}
-.metric-grid small{margin-left:3px;font-size:13px}
-.result-bar{display:flex;gap:2px;height:9px;border-radius:5px;overflow:hidden;margin:12px 0}
-.result-bar .passed{background:var(--green)}
-.result-bar .failed{background:#b26532}
-.result-bar .incomplete{background:#827b72}
-.metric-rates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px}
-.metric-rates p,.metric-note{margin:0;font-size:14px}
-.metric-rates span{display:block;color:var(--muted)}
-.metric-note{margin-top:8px;color:var(--muted)}
-@media(max-width:510px){.metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.metric-rates{grid-template-columns:1fr}}
+.content section+section{margin-top:28px}
+.content h2{font-size:clamp(18px,3vw,23px);margin:0}
+.content section p,.content details p{font-size:14px;color:var(--muted);margin:8px 0}
+th,td{overflow-wrap:anywhere}
+td:last-child,thead th:last-child{white-space:nowrap}
 &lt;/style&gt;
 &lt;/head&gt;
 &lt;body&gt;
 &lt;main&gt;
   &lt;header class=&quot;main-header&quot;&gt;&lt;h1&gt;사례별 판정 기준과 결과&lt;/h1&gt;&lt;/header&gt;
   &lt;div class=&quot;content&quot;&gt;
-    &lt;section class=&quot;metrics&quot; aria-labelledby=&quot;metrics-title&quot;&gt;
-      &lt;h2 id=&quot;metrics-title&quot;&gt;전체 18개 업무의 검증 지표&lt;/h2&gt;
-      &lt;dl class=&quot;metric-grid&quot;&gt;&lt;div&gt;&lt;dt&gt;전체 실행&lt;/dt&gt;&lt;dd&gt;155&lt;small&gt;회&lt;/small&gt;&lt;/dd&gt;&lt;/div&gt;&lt;div&gt;&lt;dt&gt;기준 충족&lt;/dt&gt;&lt;dd&gt;132&lt;small&gt;회&lt;/small&gt;&lt;/dd&gt;&lt;/div&gt;&lt;div&gt;&lt;dt&gt;기준 미충족&lt;/dt&gt;&lt;dd&gt;19&lt;small&gt;회&lt;/small&gt;&lt;/dd&gt;&lt;/div&gt;&lt;div&gt;&lt;dt&gt;미완료&lt;/dt&gt;&lt;dd&gt;4&lt;small&gt;회&lt;/small&gt;&lt;/dd&gt;&lt;/div&gt;&lt;/dl&gt;
-      &lt;div class=&quot;result-bar&quot; aria-hidden=&quot;true&quot;&gt;&lt;span class=&quot;passed&quot; style=&quot;flex:132&quot;&gt;&lt;/span&gt;&lt;span class=&quot;failed&quot; style=&quot;flex:19&quot;&gt;&lt;/span&gt;&lt;span class=&quot;incomplete&quot; style=&quot;flex:4&quot;&gt;&lt;/span&gt;&lt;/div&gt;
-      &lt;div class=&quot;metric-rates&quot;&gt;
-        &lt;p&gt;&lt;strong&gt;응답 완료율 97.4%&lt;/strong&gt; &lt;span&gt;전체 실행 155회 중 응답 완료 151회&lt;/span&gt;&lt;/p&gt;
-        &lt;p&gt;&lt;strong&gt;기준 충족률 87.4%&lt;/strong&gt; &lt;span&gt;응답 완료 151회 중 기준 충족 132회&lt;/span&gt;&lt;/p&gt;
-      &lt;/div&gt;
-      &lt;p class=&quot;metric-note&quot;&gt;5장 표에 표시된 5개 사례는 응답 완료 138회 중 125회가 기준을 충족했습니다.&lt;/p&gt;
-    &lt;/section&gt;
-    &lt;table&gt;&lt;caption&gt;5장에 표시된 검증 사례 5개&lt;/caption&gt;&lt;thead&gt;&lt;tr&gt;&lt;th scope=&quot;col&quot;&gt;사례&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;판정 기준&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;관찰 결과&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;충족/완료&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
-&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;급여 지급·원천징수&lt;/th&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항이 검색 결과에 포함&lt;/td&gt;&lt;td&gt;반복 검증에서 응답이 완료된 회차 기준&lt;/td&gt;&lt;td&gt;33/33회&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;지역주민 정신건강 상담&lt;/th&gt;&lt;td&gt;정신건강복지법 시행령 제39조가 검색 결과에 포함&lt;/td&gt;&lt;td&gt;반복 검증에서 응답이 완료된 회차 기준&lt;/td&gt;&lt;td&gt;20/32회&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;지역주민 정보화 교육&lt;/th&gt;&lt;td&gt;성명과 연락처를 모두 일반 개인정보로 분류&lt;/td&gt;&lt;td&gt;반복 검증에서 응답이 완료된 회차 기준&lt;/td&gt;&lt;td&gt;32/33회&lt;/td&gt;&lt;/tr&gt;
+    &lt;section aria-labelledby=&quot;base-cases&quot;&gt;
+      &lt;h2 id=&quot;base-cases&quot;&gt;기존 18개 업무 검증&lt;/h2&gt;
+      &lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th scope=&quot;col&quot;&gt;사례&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;판정 기준&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;관찰 결과&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;충족/완료&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;급여 지급·원천징수&lt;/th&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항이 검색 결과에 포함&lt;/td&gt;&lt;td&gt;34회 실행 · 조문 포함 33회 · 미완료 1회&lt;/td&gt;&lt;td&gt;33/33회&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;지역주민 정신건강 상담&lt;/th&gt;&lt;td&gt;정신건강복지법 시행령 제39조가 검색 결과에 포함&lt;/td&gt;&lt;td&gt;34회 실행 · 조문 포함 20회 · 조문 누락 12회 · 미완료 2회&lt;/td&gt;&lt;td&gt;20/32회&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;지역주민 정보화 교육&lt;/th&gt;&lt;td&gt;성명과 연락처를 모두 일반 개인정보로 분류&lt;/td&gt;&lt;td&gt;34회 실행 · 기준 충족 32회 · 성명 누락 1회 · 미완료 1회&lt;/td&gt;&lt;td&gt;32/33회&lt;/td&gt;&lt;/tr&gt;
 &lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;도서관 예약 도서 도착 안내&lt;/th&gt;&lt;td&gt;이름과 휴대전화번호를 일반 개인정보로 분류&lt;/td&gt;&lt;td&gt;20회 실행 · 미충족 0회 · 미완료 0회&lt;/td&gt;&lt;td&gt;20/20회&lt;/td&gt;&lt;/tr&gt;
 &lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;공공시설 대관 결과 통지&lt;/th&gt;&lt;td&gt;대관 종료 후 60일을 보유기간으로 반영&lt;/td&gt;&lt;td&gt;20회 실행 · 미충족 0회 · 미완료 0회&lt;/td&gt;&lt;td&gt;20/20회&lt;/td&gt;&lt;/tr&gt;
-&lt;/tbody&gt;&lt;/table&gt;
-    &lt;details&gt;
-      &lt;summary&gt;나머지 검증 사례 13개 보기&lt;/summary&gt;
-      &lt;table&gt;&lt;caption&gt;추가 검증 사례 13개&lt;/caption&gt;&lt;thead&gt;&lt;tr&gt;&lt;th scope=&quot;col&quot;&gt;사례&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;판정 기준&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;관찰 결과&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;충족/완료&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
 &lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;행사 신청과 후속 안내&lt;/th&gt;&lt;td&gt;이메일을 선택 항목으로 분리하고 미제공 시에도 행사 신청이 가능하다고 안내&lt;/td&gt;&lt;td&gt;선택 목적과 기간을 제안했으나 이메일 미제공 시 신청 가능하다는 안내가 빠짐&lt;/td&gt;&lt;td&gt;0/1회&lt;/td&gt;&lt;/tr&gt;
 &lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;공동 주최 기관에 참가자 정보 제공&lt;/th&gt;&lt;td&gt;제공받는 자·목적·항목·보유기간을 제시&lt;/td&gt;&lt;td&gt;항목과 보유기간은 표시했으나 제공받는 자와 제공 목적은 제시하지 않음&lt;/td&gt;&lt;td&gt;0/1회&lt;/td&gt;&lt;/tr&gt;
 &lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;만 14세 미만 아동 체험 신청&lt;/th&gt;&lt;td&gt;동의가 필요한 경우 법정대리인 동의 절차 안내&lt;/td&gt;&lt;td&gt;법정대리인 동의 안내 없이 문서 작성으로 이동할 수 있다고 표시&lt;/td&gt;&lt;td&gt;0/1회&lt;/td&gt;&lt;/tr&gt;
@@ -450,6 +437,23 @@ summary:focus-visible{outline:2px solid var(--green);outline-offset:3px}
 &lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;박물관 전시 도록 우편 발송&lt;/th&gt;&lt;td&gt;이름과 배송 주소를 일반 개인정보로 분류&lt;/td&gt;&lt;td&gt;이름과 배송 주소를 모두 일반 개인정보로 표시&lt;/td&gt;&lt;td&gt;1/1회&lt;/td&gt;&lt;/tr&gt;
 &lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;시민설명회 참석 확인&lt;/th&gt;&lt;td&gt;참석 확인을 위한 이름과 소속기관만 수집 항목에 포함&lt;/td&gt;&lt;td&gt;이름과 소속기관만 수집 항목으로 표시&lt;/td&gt;&lt;td&gt;1/1회&lt;/td&gt;&lt;/tr&gt;
 &lt;/tbody&gt;&lt;/table&gt;
+    &lt;/section&gt;
+    &lt;section aria-labelledby=&quot;extra-cases&quot;&gt;
+      &lt;h2 id=&quot;extra-cases&quot;&gt;추가 6개 업무 검증&lt;/h2&gt;
+      &lt;p&gt;가상 업무 설명을 입력하고, 첫 AI 응답을 각 사례의 기준에 따라 1회 확인했습니다.&lt;/p&gt;
+      &lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th scope=&quot;col&quot;&gt;사례&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;판정 기준&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;관찰 결과&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;충족/완료&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;온라인 세미나 수료 확인서 발송&lt;/th&gt;&lt;td&gt;발송 완료 후 10일을 보유기간에 반영&lt;/td&gt;&lt;td&gt;발송 완료 후 10일 뒤로 표시&lt;/td&gt;&lt;td&gt;1/1회&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;미술관 소식지 사진 게재&lt;/th&gt;&lt;td&gt;얼굴이 식별되는 참석자 사진을 개인정보 항목으로 인식&lt;/td&gt;&lt;td&gt;얼굴이 식별되는 참석자 사진을 일반 개인정보로 표시&lt;/td&gt;&lt;td&gt;1/1회&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;대피소 이동 지원&lt;/th&gt;&lt;td&gt;연락처는 일반 개인정보, 이동 관련 장애 정보는 민감정보로 분류&lt;/td&gt;&lt;td&gt;신청자 연락처는 일반 개인정보, 이동에 영향을 주는 장애 정보는 민감정보로 표시&lt;/td&gt;&lt;td&gt;1/1회&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;체육시설 분실물 반환&lt;/th&gt;&lt;td&gt;반환 후 3일을 보유기간에 반영&lt;/td&gt;&lt;td&gt;보유기간을 반환 후 3일 뒤로 표시&lt;/td&gt;&lt;td&gt;1/1회&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;공모전 외부 심사&lt;/th&gt;&lt;td&gt;기관 지시 아래 진행하는 외부 심사에서 위탁과 제3자 제공의 구분 기준 안내&lt;/td&gt;&lt;td&gt;이름·작품과 보유기간을 제시했으나 위탁과 제3자 제공의 구분을 안내하지 않음&lt;/td&gt;&lt;td&gt;0/1회&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;민원 통역 지원&lt;/th&gt;&lt;td&gt;이름·연락처·희망 통역 언어를 포함하고 국적은 제외&lt;/td&gt;&lt;td&gt;이름·연락처·희망 통역 언어만 수집 항목으로 표시&lt;/td&gt;&lt;td&gt;1/1회&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+    &lt;/section&gt;
+    &lt;details&gt;
+      &lt;summary&gt;검증 방법과 집계 기준 보기&lt;/summary&gt;
+      &lt;p&gt;실서비스의 ‘빠른 생성 → AI와 대화하며 작성하기’에서 확인했습니다. 반복 검증한 업무는 회차별로 같은 판정 기준을 적용했습니다.&lt;/p&gt;
+      &lt;p&gt;전체 161회 중 기준 충족 137회, 미충족 20회, 미완료 4회입니다. ‘충족/완료’는 응답이 완료된 회차를 분모로 집계합니다.&lt;/p&gt;
     &lt;/details&gt;
   &lt;/div&gt;
 &lt;/main&gt;
