@@ -8,7 +8,7 @@
 :root{color-scheme:light;--bg:#fffefa;--panel:#f5f4ef;--line:#dedbd2;--mint:#285c52;--white:#262521;--muted:#57564e;--gold:#5a5144}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font:17px/1.55 "Pretendard","Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;word-break:keep-all}
 .deck{width:min(100%,1500px);margin:auto}.slide{min-height:calc(100dvh - 65px);padding:clamp(24px,6vw,94px);display:flex;flex-direction:column;justify-content:center;background:var(--bg)}.demo .card{position:relative;border:0;border-top:1px solid var(--line);border-radius:0;padding-left:2.1rem}.demo .card::before{content:"✓";position:absolute;left:.35rem;top:clamp(12px,2.2vw,32px);color:var(--mint);font-weight:750}.slide[hidden],aside[hidden]{display:none}
-.eyebrow{color:var(--mint);font-weight:650;letter-spacing:.02em;margin:0 0 1rem}h1,h2,h3,p{margin:0}h1{font-size:clamp(54px,9.6vw,142px);line-height:1.05;letter-spacing:-.05em}h2{font-size:clamp(31px,5.1vw,76px);line-height:1.14;letter-spacing:-.055em;margin-bottom:clamp(16px,3vw,42px)}h3{font-size:clamp(18px,2.15vw,32px);letter-spacing:-.04em}.accent{color:var(--mint)}.sub{font-size:clamp(16px,2.2vw,33px);color:var(--muted);margin-top:1rem}.grid{display:grid;gap:14px;grid-template-columns:repeat(var(--cols,3),minmax(0,1fr))}.card{border:1px solid var(--line);background:var(--bg);padding:clamp(12px,2.2vw,32px);border-radius:9px}.card p,.card ul{color:var(--muted);margin-top:8px;font-size:clamp(15px,1.35vw,21px)}.card ul{padding-left:1.15em;margin-bottom:0}.index{color:var(--gold);font:700 15px system-ui;display:block;margin-bottom:8px}.callout{border-left:3px solid var(--mint);padding:10px 16px;background:#eff3ed;margin-top:18px;font-size:clamp(15px,1.4vw,22px)}.example{font-size:clamp(18px,2vw,28px);margin:0 0 20px;padding:16px 20px;background:var(--panel);border-left:3px solid var(--mint);border-radius:0 6px 6px 0}.foot{margin-top:14px;color:var(--muted);font-size:14px}.slide:first-child,.slide:last-child{background:var(--bg)}.cover{display:grid;grid-template-columns:1.8fr 1fr;align-items:center;gap:35px}.cover .card{background:var(--panel)}.rule{border-top:1px solid var(--line);padding-top:12px;margin-top:12px;color:var(--muted)}a{color:var(--mint)}.cta{display:inline-block;align-self:flex-start;margin-top:1.4rem;padding:10px 16px;border:1px solid var(--mint);border-radius:8px;text-decoration:none;font-weight:700}.cta:hover{background:#eff3ed;color:var(--mint)}nav{min-height:65px;display:flex;gap:8px;align-items:center;justify-content:center;padding:8px;background:#faf9f5;position:sticky;bottom:0;border-top:1px solid var(--line);flex-wrap:wrap}nav button{font:inherit;font-size:14px;color:var(--white);border:1px solid var(--line);background:var(--panel);border-radius:7px;padding:6px 10px;cursor:pointer}button:disabled{opacity:.4;cursor:default}button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}output{font-variant-numeric:tabular-nums;color:var(--muted);min-width:60px;text-align:center}aside{position:fixed;bottom:76px;left:50%;transform:translateX(-50%);width:min(90vw,760px);max-height:40vh;overflow:auto;background:#fffefa;border:1px solid var(--mint);padding:16px 22px;border-radius:10px;box-shadow:0 8px 50px #24231e30}aside strong{color:var(--mint)}
+.eyebrow{color:var(--mint);font-weight:650;letter-spacing:.02em;margin:0 0 1rem}h1,h2,h3,p{margin:0}h1{font-size:clamp(54px,9.6vw,142px);line-height:1.05;letter-spacing:-.05em}h2{font-size:clamp(31px,5.1vw,76px);line-height:1.14;letter-spacing:-.055em;margin-bottom:clamp(16px,3vw,42px)}h3{font-size:clamp(18px,2.15vw,32px);letter-spacing:-.04em}.accent{color:var(--mint)}.sub{font-size:clamp(16px,2.2vw,33px);color:var(--muted);margin-top:1rem}.grid{display:grid;gap:14px;grid-template-columns:repeat(var(--cols,3),minmax(0,1fr))}.card{border:1px solid var(--line);background:var(--bg);padding:clamp(12px,2.2vw,32px);border-radius:9px}.card p,.card ul{color:var(--muted);margin-top:8px;font-size:clamp(15px,1.35vw,21px)}.card ul{padding-left:1.15em;margin-bottom:0}.index{color:var(--gold);font:700 15px system-ui;display:block;margin-bottom:8px}.callout{border-left:3px solid var(--mint);padding:10px 16px;background:#eff3ed;margin-top:18px;font-size:clamp(15px,1.4vw,22px)}.example{font-size:clamp(18px,2vw,28px);margin:0 0 20px;padding:16px 20px;background:var(--panel);border-left:3px solid var(--mint);border-radius:0 6px 6px 0}.foot{margin-top:14px;color:var(--muted);font-size:14px}.slide:first-child,.slide:last-child{background:var(--bg)}.cover{display:grid;grid-template-columns:1.8fr 1fr;align-items:center;gap:35px}.cover .card{background:var(--panel)}.rule{border-top:1px solid var(--line);padding-top:12px;margin-top:12px;color:var(--muted)}a{color:var(--mint)}.cta{display:inline-block;align-self:flex-start;margin-top:1.4rem;padding:10px 16px;border:1px solid var(--mint);border-radius:8px;text-decoration:none;font-weight:700}.cta:hover{background:#eff3ed;color:var(--mint)}nav{min-height:65px;display:flex;gap:8px;align-items:center;justify-content:center;padding:8px;background:#faf9f5;position:sticky;bottom:0;border-top:1px solid var(--line);flex-wrap:wrap}nav button{font:inherit;font-size:14px;color:var(--white);border:1px solid var(--line);background:var(--panel);border-radius:7px;padding:6px 10px;cursor:pointer}button:disabled{opacity:.4;cursor:default}button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}output{font-variant-numeric:tabular-nums;color:var(--muted);min-width:60px;text-align:center}
 .sample{margin:18px 0 0}
 .process{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:0;padding:0;list-style:none}
 .process li{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:clamp(14px,2vw,25px)}
@@ -17,7 +17,7 @@
 .process p{color:var(--muted);margin-top:8px;font-size:clamp(15px,1.28vw,20px)}
 @media(max-width:820px){.process{grid-template-columns:1fr;gap:12px}.process li+li::before{content:none}}
 @media(max-width:680px){.grid,.cover{grid-template-columns:1fr}.cover .card{transform:none}.slide{min-height:calc(100dvh - 100px)}}
-@media print{@page{size:A4 landscape;margin:0}body{print-color-adjust:exact;-webkit-print-color-adjust:exact}.slide,.slide[hidden]{display:flex;min-height:0;height:210mm;padding:16mm;break-after:page}.slide:last-child{break-after:auto}nav,aside{display:none!important}h2{font-size:37pt}.cover .card{transform:none}}
+@media print{@page{size:A4 landscape;margin:0}body{print-color-adjust:exact;-webkit-print-color-adjust:exact}.slide,.slide[hidden]{display:flex;min-height:0;height:210mm;padding:16mm;break-after:page}.slide:last-child{break-after:auto}nav{display:none!important}h2{font-size:37pt}.cover .card{transform:none}}
 
 #history-open,#verification-open,.history-button{font:inherit;font-weight:700;color:var(--mint);background:var(--bg);cursor:pointer}
 #history-open,#verification-open{margin-top:.75rem;padding:6px 10px;font-size:.8125rem;line-height:1.4;border-radius:6px}
@@ -67,29 +67,31 @@ dialog::backdrop{background:#24231e72}
 .appendices > button.cta { margin: 0 !important; min-height: 44px; max-width: 100%; white-space: normal; }
 .appendices > button.cta:hover, nav button:not(:disabled):hover { background: var(--pitch-accent-soft); }
 nav button { min-height: 44px; }
-.context-slide { gap: clamp(10px, 1.5vw, 22px); padding-block: clamp(22px, 3.5vw, 52px); }
+.context-slide { gap: clamp(12px, 1.55vw, 23px); padding-block: clamp(22px, 3.5vw, 52px); }
 .context-slide .eyebrow, .context-slide h2 { margin: 0; }
 .context-slide h2 { font-size: clamp(29px, 4.65vw, 70px); }
 .news-cases { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(10px, 1.5vw, 24px); }
-.news-case { display: flex; flex-direction: column; gap: 7px; padding: clamp(13px, 1.8vw, 28px); border: 1px solid var(--line); border-top: 3px solid var(--mint); border-radius: 8px; background: var(--panel); }
-.news-case h3 { font-size: clamp(18px, 2.05vw, 29px); }
-.news-case p, .consent-check p { font-size: clamp(15px, 1.4vw, 20px); }
-.news-case .case-amount { color: var(--mint); font-size: clamp(22px, 2.4vw, 34px); font-weight: 800; line-height: 1.2; }
-.news-case a { align-self: flex-start; margin-top: auto; padding-top: 5px; color: var(--mint); font-size: 14px; text-underline-offset: .2em; }
-.consent-check { padding-left: 14px; border-left: 3px solid var(--mint); }
-.consent-check h3 { font-size: clamp(17px, 1.8vw, 25px); }
-#context-demo { margin-top: 0; color: var(--mint); }
-@media (max-width: 650px) { .news-cases { grid-template-columns: minmax(0, 1fr); } }
-@media print { #context-demo { display: none; } }
-#notes { z-index: 4; max-height: min(52dvh, 530px); width: min(94vw, 780px); }
-.notes-header { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 10px; }
-.notes-body > * + * { margin-top: .8em; }
-.notes-body ul { padding-left: 1.35em; }
-.notes-body li + li { margin-top: .35em; }
-.notes-body h3 { font-size: 1rem; margin-top: 1em; }
-.notes-body blockquote { margin: .45em 0 0; background: var(--panel); border-left: 3px solid var(--line); padding: .5em .9em; }
-.notes-close { min-height: 40px; }
-@media (max-width: 460px) { #notes { bottom: 118px; } }
+.news-case { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr); min-width: 0; border: 1px solid var(--line); border-top: 3px solid var(--mint); border-radius: 8px; background: var(--panel); }
+.news-visual { display: flex; flex-direction: column; margin: 0; min-width: 0; }
+.news-visual img { display: block; width: 100%; height: 0; flex: 1; min-height: 98px; object-fit: cover; }
+.news-visual figcaption { padding: 4px 6px; color: var(--muted); font-size: 11px; text-align: center; }
+.news-copy { display: flex; flex-direction: column; gap: 6px; padding: clamp(11px, 1.6vw, 24px); overflow-wrap: anywhere; }
+.news-case h3 { font-size: clamp(17px, 1.75vw, 25px); line-height: 1.3; }
+.news-case p, .audience-list p { font-size: clamp(14px, 1.26vw, 18px); line-height: 1.5; }
+.news-case .case-amount { color: var(--mint); font-size: clamp(19px, 2vw, 30px); font-weight: 800; line-height: 1.25; }
+.news-case a { align-self: flex-start; margin-top: auto; padding-top: 3px; color: var(--mint); font-size: 14px; text-underline-offset: .2em; }
+.context-audience h3 { font-size: clamp(19px, 2.2vw, 31px); }
+.audience-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px clamp(10px, 1.5vw, 24px); list-style: none; margin: 6px 0 0; padding: 0; }
+.audience-list li { border-top: 1px solid var(--line); padding-top: 8px; min-width: 0; overflow-wrap: anywhere; }
+.audience-list strong { display: block; color: var(--mint); font-size: clamp(15px, 1.45vw, 21px); }
+.audience-list p { margin-top: 3px; }
+@media (max-width: 760px) {
+  .news-cases, .audience-list { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 410px) {
+  .news-case { grid-template-columns: minmax(0, 1fr) minmax(0, 2.3fr); }
+  .news-visual figcaption { text-align: left; }
+}
 @media print {
   .slide { min-height: 0; }
   .appendices { display: none; }
@@ -121,23 +123,47 @@ nav button { min-height: 44px; }
   <h2 id="s-context">동의서 작성이 중요한 이유</h2>
   <div class="news-cases">
     <article class="news-case">
-      <h3>SK텔레콤 개인정보 유출</h3>
-      <p class="case-amount">과징금 약 1,348억 원</p>
-      <p>개인정보위는 회사의 안전조치 위반과 함께 개인정보 보호책임자(CPO) 지정·업무 수행 소홀을 지적했습니다.</p>
-      <a href="https://www.hani.co.kr/arti/economy/it/1215677.html" target="_blank" rel="noopener noreferrer">한겨레 보도 · 2025. 8. 28.</a>
+      <figure class="news-visual">
+        <img src="https://flexible.img.hani.co.kr/flexible/normal/625/410/imgdb/original/2025/0828/20250828501346.webp" width="625" height="410" alt="서울 시내 SK텔레콤 대리점" referrerpolicy="no-referrer">
+        <figcaption>사진 · 연합뉴스</figcaption>
+      </figure>
+      <div class="news-copy">
+        <h3>SK텔레콤 개인정보 유출</h3>
+        <p class="case-amount">과징금 약 1,348억 원</p>
+        <p>개인정보위는 안전조치 위반과 개인정보 보호책임자(CPO) 지정·업무 수행 소홀을 지적했습니다.</p>
+        <a href="https://www.hani.co.kr/arti/economy/it/1215677.html" target="_blank" rel="noopener noreferrer">한겨레 · 2025. 8. 28.</a>
+      </div>
     </article>
     <article class="news-case">
-      <h3>메타의 민감정보 광고 활용</h3>
-      <p class="case-amount">과징금 약 216억 원</p>
-      <p>종교·정치적 견해 등 민감정보를 적법한 처리 근거 없이 수집해 맞춤형 광고에 활용한 사례입니다.</p>
-      <a href="https://zdnet.co.kr/view/?no=20241104191751" target="_blank" rel="noopener noreferrer">ZDNet Korea 보도 · 2024. 11. 5.</a>
+      <figure class="news-visual">
+        <img src="https://cdn.the-today.com/news/photo/202611/93633_115184_1528.png" width="770" height="612" alt="휴대전화 화면에 표시된 메타 로고" referrerpolicy="no-referrer">
+        <figcaption>사진 · 로이터/연합뉴스</figcaption>
+      </figure>
+      <div class="news-copy">
+        <h3>메타의 사진·영상 접근</h3>
+        <p class="case-amount">과징금 8억 500만 유로</p>
+        <p>이탈리아 감독당국은 페이스북이 휴대전화 사진·영상에 접근할 때 구체적인 동의를 받지 않았다고 판단했습니다.</p>
+        <a href="https://www.the-today.com/news/articleView.html?idxno=93633" target="_blank" rel="noopener noreferrer">더투데이 · 2026. 11. 16.</a>
+      </div>
     </article>
   </div>
-  <div class="consent-check">
-    <h3>수집 전에 담당자가 확인할 것</h3>
-    <p>처리 근거와 수집 목적, 필요한 항목, 보유기간을 확인합니다. 동의를 받을 때는 거부할 권리와 거부에 따른 불이익도 안내합니다.</p>
-  </div>
-  <a class="cta" id="context-demo" href="https://dongui-bogam.dongui-bogam.workers.dev/" target="_blank" rel="noopener noreferrer">실서비스 시연 시작</a>
+  <section class="context-audience" aria-labelledby="audience-title">
+    <h3 id="audience-title">동의보감 AI, 누가 쓰나요?</h3>
+    <ul class="audience-list">
+      <li>
+        <strong>신규·변경 업무 담당자</strong>
+        <p>새로 맡거나 바뀐 업무에서 개인정보 수집 근거를 찾아야 하는 분</p>
+      </li>
+      <li>
+        <strong>동의서 작성 실무자</strong>
+        <p>수집 근거는 알지만 동의서 작성 기준이나 양식이 필요한 분</p>
+      </li>
+      <li>
+        <strong>개인정보 보호담당자</strong>
+        <p>법령 변경을 확인하고 기관에서 쓰는 동의서를 검토하는 분</p>
+      </li>
+    </ul>
+  </section>
 </section>
 <section class="slide evaluation-slide" hidden aria-labelledby="s2">
   <p class="eyebrow">기능 검증 · 서비스 개선</p>
@@ -174,60 +200,10 @@ nav button { min-height: 44px; }
 </section>
 </main>
 
-<aside id="notes" aria-labelledby="notes-title" hidden>
-  <div class="notes-header">
-    <strong id="notes-title">발표자 노트</strong>
-    <button class="history-button notes-close" id="notes-close" type="button">닫기</button>
-  </div>
-  <div class="notes-body" id="script"></div>
-</aside>
-<template class="notes-template">
-  <h3>0:00–0:20 · 서비스 소개</h3>
-  <p>“안녕하세요. 동의보감 AI입니다. 업무 담당자와 개인정보 보호담당자가 수집 근거를 찾고 동의서 초안을 작성할 수 있도록 만들었습니다.”</p>
-</template>
-<template class="notes-template">
-  <h3>0:20–0:40 · 개인정보 보호 사례</h3>
-  <p>“SK텔레콤 유출 사고에서는 안전조치와 개인정보 보호책임자 업무가 지적됐고, 메타 사례에서는 민감정보의 처리 근거가 문제였습니다. 보안은 안전조치로 지키고, 수집 단계에서는 근거·항목·기간을 검토해야 합니다. 실제 화면에서 이 검토가 동의서 초안으로 이어지는 과정을 보여드리겠습니다.”</p>
-  <p>두 과징금은 기사에서 보도한 당시 회사 대상 처분입니다.</p>
-  <h3>현장 역할 · 2명</h3>
-  <p>발표자는 진행과 답변을 맡습니다. 동료는 실서비스 화면 조작, 전환 시각 확인, 질의응답 때 해당 별첨 열기를 맡습니다. 발표자가 “실제 화면에서 보여드리겠습니다”라고 말하면 동료가 실서비스 탭을 엽니다.</p>
-  <h3>0:40–6:40 · 실서비스 시연</h3>
-  <ul>
-    <li><b>0:40–1:40</b> <b>실서비스 시연 시작 › 빠른 생성 › AI와 대화하며 작성하기</b>를 누릅니다. 준비한 업무 설명을 붙여넣고 <b>AI와 대화 시작</b>을 누릅니다.</li>
-    <li><b>1:40–3:00</b> 대화에서 항목과 보유기간을 확인합니다. 목적 외 이용·제3자 제공 여부를 확인하고 <b>이 내용으로 동의서 만들기</b>를 누릅니다. 보통 4단계로 이동하며, 주민등록번호 처리 근거가 미확인 상태면 3단계가 먼저 열릴 수 있습니다. 분류를 자세히 보여줄 때는 <b>2단계 항목 분류 검토</b>를 엽니다.</li>
-    <li><b>3:00–5:10</b> <b>3단계 법적 근거 탐색</b>에서 근거 하나만 보여줍니다. 대화에서 넘어온 근거가 있으면 <b>입력한 근거</b> 또는 <b>적용한 근거</b>를 펼쳐 조문과 적용 항목을 확인합니다. 새 후보를 보여줄 때는 <b>전문 보기 › 법령 원문 보기</b>로 원문을 확인합니다. 해당 업무의 요건을 확인한 경우에만 <b>이 법령 선택</b>을 눌러 항목과 확인란을 체크하고 <b>근거 적용</b>을 누릅니다. 근거가 부족하면 확인이 필요한 항목이라고 설명합니다.</li>
-    <li><b>5:10–6:40</b> <b>4단계 문서 작성 및 미리보기</b>로 돌아옵니다. 기관명과 빠진 내용을 확인하고 같은 화면 오른쪽의 <b>문서 미리보기</b>에서 A4 초안을 보여줍니다. “방금 확인한 항목과 처리 내용이 문서에 이렇게 들어갑니다”라고 말합니다. 남는 시간이 있으면 <b>완성하기</b>의 최종 점검을 거쳐 PDF·한글(HWPX) 저장과 인쇄 위치를 보여준 뒤, 발표 탭의 3장으로 넘어갑니다.</li>
-  </ul>
-  <h3>리허설용 기존 검증 입력 · 선택</h3>
-  <p>아래 문구는 별첨 기능 검증 결과의 Case 2(민감정보)에 사용된 입력입니다.</p>
-  <blockquote>공공기관에서 지역주민을 대상으로 정신건강 상담 프로그램을 운영하려고 합니다. 프로그램 신청 및 맞춤형 상담을 위해 성명, 생년월일, 연락처, 심리검사 결과를 수집하려고 합니다. 개인정보 수집·이용 동의서를 작성해 주세요.</blockquote>
-  <h3>리허설에서 준비할 화면</h3>
-  <p>리허설에서 같은 업무의 3단계 법령 후보 화면과 4단계 A4 미리보기를 확보해 둡니다. 발표 시작 후 <b>3분까지</b> 실서비스에서 법령 검토 화면에 도달하지 못하면 “조회가 진행 중이라 미리 준비한 같은 업무 화면에서 이어서 보여드리겠습니다”라고 말하고 준비해 둔 화면으로 전환합니다. 리허설 입력에는 항목명만 적습니다. 발표 화면을 공유할 때는 노트를 닫아 둡니다.</p>
-</template>
-<template class="notes-template">
-  <h3>6:40–8:10 · 검증 결과와 개선 현황</h3>
-  <p>“세 가지 사례를 각각 10회 검증했습니다. 주민등록번호와 민감정보 사례는 기준 조문 포함 여부를, 일반 개인정보 사례는 성명과 연락처의 분류를 확인했습니다. 각 기준을 충족한 회차는 총 30회 중 26회였습니다.”</p>
-  <p>“민감정보에서 기준 조문이 세 번 빠졌고, 일반 개인정보에서는 성명이 한 번 누락됐습니다. 업무 유형을 늘려 항목 분류와 조문 적용 요건을 더 확인해야 합니다. 응답 시간과 장애 시 복구 여부도 별도로 검증할 항목입니다.”</p>
-  <p><b>기술 설명 · 15초</b> “AI 요청은 OpenRouter, 공식 조문 조회는 국가법령정보센터 Open API를 사용합니다. 일부 AI 조회에서 공식 API가 실패하면 법령 MCP를 대체 경로로 사용합니다.”</p>
-</template>
-<template class="notes-template">
-  <h3>8:10–9:00 · 마무리</h3>
-  <p>“동의보감 AI는 업무 설명에서 시작해 담당자가 검토할 수 있는 동의서 초안까지 연결합니다. AI가 후보를 제안하고, 서버가 공식 원문을 대조하며, 적용과 최종 문서는 담당자가 결정합니다. 감사합니다.”</p>
-  <h3>9:00–10:00 · 시연 지연 및 화면 전환 여유</h3>
-  <p>질문이 나오면 동료가 기능 검증 결과나 시스템 개선 이력을 엽니다. 발표자는 결론부터 말하고, 확인 근거가 필요하면 동료가 보여주는 표나 화면을 짚습니다.</p>
-  <h3>기술 질문에 답하기 전 팀에서 맞출 항목</h3>
-  <ul>
-    <li>배포 모델명과 외부 서비스 호출 경로를 담당자에게 확인합니다.</li>
-    <li>법령 조회 실패 때 재시도·MCP 전환이 일어나는 범위와 외부 서비스의 데이터 처리 조건을 확인합니다.</li>
-    <li>실제 응답 시간, 업무별 적용 타당성, 문서 품질에 대한 측정 자료가 있는지 확인합니다.</li>
-  </ul>
-  <p>운영 수치나 세부 설정이 확인되지 않은 질문에는 “현재 확인된 범위는 여기까지입니다. 말씀하신 부분은 운영 설정이나 테스트 기록을 확인해 답변드리겠습니다”라고 답합니다.</p>
-</template>
 <nav aria-label="발표 제어">
 <button id="prev" type="button" aria-label="이전 슬라이드">← 이전</button>
 <output id="page" aria-live="polite"></output>
 <button id="next" type="button" aria-label="다음 슬라이드">다음 →</button>
-<button id="noteButton" type="button" aria-controls="notes" aria-pressed="false">발표자 노트</button>
 <button id="full" type="button">전체 화면</button>
 </nav>
 
@@ -581,10 +557,6 @@ const slides = [...document.querySelectorAll('.slide')];
 const prev = document.querySelector('#prev');
 const next = document.querySelector('#next');
 const page = document.querySelector('#page');
-const notes = document.querySelector('#notes');
-const script = document.querySelector('#script');
-const noteTemplates = [...document.querySelectorAll('.notes-template')];
-const noteButton = document.querySelector('#noteButton');
 const full = document.querySelector('#full');
 let current = 0;
 function show(index) {
@@ -593,14 +565,7 @@ function show(index) {
   page.textContent = (current + 1) + ' / ' + slides.length;
   prev.disabled = current === 0;
   next.disabled = current === slides.length - 1;
-  script.replaceChildren(noteTemplates[current].content.cloneNode(true));
-  notes.scrollTop = 0;
   window.scrollTo(0, 0);
-}
-function toggleNotes() {
-  notes.hidden = !notes.hidden;
-  noteButton.setAttribute('aria-pressed', String(!notes.hidden));
-  (notes.hidden ? noteButton : document.querySelector('#notes-close')).focus({ preventScroll: true });
 }
 async function toggleFullscreen() {
   try {
@@ -612,13 +577,6 @@ async function toggleFullscreen() {
 }
 prev.onclick = () => show(current - 1);
 next.onclick = () => show(current + 1);
-noteButton.onclick = toggleNotes;
-document.querySelector('#notes-close').onclick = toggleNotes;
-document.querySelectorAll('#live-demo, #context-demo').forEach(link => {
-  link.addEventListener('click', () => {
-    if (!notes.hidden) toggleNotes();
-  });
-});
 full.onclick = toggleFullscreen;
 document.addEventListener('fullscreenchange', () => {
   full.textContent = document.fullscreenElement ? '전체 화면 종료' : '전체 화면';
@@ -629,15 +587,8 @@ document.addEventListener('keydown', (event) => {
     ArrowRight: () => show(current + 1), ArrowLeft: () => show(current - 1),
     PageDown: () => show(current + 1), PageUp: () => show(current - 1),
     Home: () => show(0), End: () => show(slides.length - 1),
-    n: toggleNotes, f: toggleFullscreen
+    f: toggleFullscreen
   };
-  if (event.key === 'Escape' && !notes.hidden) {
-    event.preventDefault();
-    toggleNotes();
-    return;
-  }
-  if (!notes.hidden && notes.contains(document.activeElement) &&
-      ['PageDown', 'PageUp', 'Home', 'End'].includes(event.key)) return;
   const key = event.key.length === 1 ? event.key.toLowerCase() : event.key;
   const action = Object.hasOwn(actions, key) ? actions[key] : null;
   if (action) { event.preventDefault(); action(); }
