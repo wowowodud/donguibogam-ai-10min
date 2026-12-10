@@ -58,19 +58,21 @@ dialog::backdrop{background:#24231e72}
 :root { --pitch-accent-soft: #eaf0ea; --pitch-nav-height: 66px; }
 .slide { min-height: calc(100dvh - var(--pitch-nav-height)); }
 .grid .card li + li { margin-top: .4em; }
-.evaluation-slide { gap: clamp(10px, 1.4vw, 20px); padding-block: clamp(22px, 3.5vw, 52px); }
+.evaluation-slide { gap: clamp(8px, 1vw, 15px); padding-block: clamp(16px, 2.5vh, 30px); }
 .evaluation-slide .eyebrow, .evaluation-slide h2 { margin: 0; }
 .evaluation-slide h2 { font-size: clamp(30px, 4.65vw, 70px); }
-.evaluation-summary { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; }
-.evaluation-number { display: block; color: var(--mint); font-size: clamp(24px, 3vw, 42px); font-weight: 800; line-height: 1.16; }
-.evaluation-rates { display:flex; flex-wrap:wrap; gap:4px 16px; margin:6px 0 0; font-size:clamp(13px,1.2vw,16px); }
-.evaluation-rates div { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px; }
-.evaluation-rates dd { margin:0; }
-.evaluation-rates dt, .evaluation-rates span { color:var(--muted); }
-.evaluation-rates strong { color:var(--mint); }
-.evaluation-summary .appendices { margin-top: 0; }
-.evaluation-table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: clamp(14px, 1.35vw, 20px); overflow-wrap: anywhere; }
-.evaluation-table th, .evaluation-table td { padding: clamp(6px, 1.1vw, 15px) clamp(5px, 1.15vw, 16px); border-bottom: 1px solid var(--line); text-align: left; }
+.evaluation-scope { color: var(--muted); font-size: clamp(14px, 1.35vw, 19px); }
+.evaluation-rates { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(8px, 1.35vw, 20px); margin: 0; }
+.evaluation-rates > div { padding: clamp(10px, 1.25vw, 18px); border: 1px solid var(--line); border-radius: 10px; background: var(--panel); }
+.evaluation-rates dt { color: var(--white); font-size: clamp(14px, 1.55vw, 21px); font-weight: 700; }
+.evaluation-rates dd { display: flex; flex-wrap: wrap; gap: 3px 12px; align-items: baseline; margin: 4px 0 0; }
+.evaluation-rates strong { color: var(--mint); font-size: clamp(33px, 4.4vw, 62px); font-weight: 800; line-height: 1.05; font-variant-numeric: tabular-nums; }
+.evaluation-rates dd span { color: var(--muted); font-size: clamp(12px, 1.15vw, 16px); }
+.evaluation-meter { display: block; flex-basis: 100%; height: 6px; margin-top: 6px; border-radius: 4px; background: var(--line); overflow: hidden; }
+.evaluation-meter::before { content: ""; display: block; width: var(--rate); height: 100%; background: var(--mint); border-radius: inherit; }
+.evaluation-slide .appendices { margin-top: 0; }
+.evaluation-table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: clamp(13px, 1.08vw, 16px); overflow-wrap: anywhere; }
+.evaluation-table th, .evaluation-table td { padding: clamp(4px, .65vw, 9px) clamp(5px, 1vw, 14px); border-bottom: 1px solid var(--line); text-align: left; }
 .evaluation-table thead { background: var(--panel); }
 .evaluation-table thead th:first-child { width: 33%; }
 .evaluation-table thead th:last-child { width: clamp(4.25em, 10vw, 8em); }
@@ -271,19 +273,17 @@ nav button { min-height: 44px; }
 <section class="slide evaluation-slide" hidden aria-labelledby="s2">
   <p class="eyebrow">기능 검증 · 서비스 개선</p>
   <h2 id="s2">검증 결과와 개선 현황</h2>
-  <div class="evaluation-summary">
+  <p class="evaluation-scope">총 24개 업무 검증 · 161회 실행</p>
+  <dl class="evaluation-rates" aria-label="전체 검증 지표">
     <div>
-      <p>총 24개 업무 검증 <strong class="evaluation-number">161회 실행 · 157회 완료</strong></p>
-      <dl class="evaluation-rates">
-        <div><dt>응답 완료율</dt><dd><strong>97.5%</strong> <span>157/161회</span></dd></div>
-        <div><dt>기준 충족률</dt><dd><strong>87.3%</strong> <span>137/157회 완료 기준</span></dd></div>
-      </dl>
+      <dt>응답 완료율</dt>
+      <dd><strong>97.5%</strong> <span>157/161회 실행 기준</span><i class="evaluation-meter" style="--rate:97.5%" aria-hidden="true"></i></dd>
     </div>
-    <div class="appendices" aria-label="검증 결과와 오류 이력 별첨">
-      <button class="cta" id="verification-open" type="button" aria-haspopup="dialog" aria-controls="verification-dialog">별첨 · 회차별 검증 결과</button>
-      <button class="cta" id="history-open" type="button" aria-haspopup="dialog" aria-controls="history">별첨 · 시스템 오류 및 해결 이력</button>
+    <div>
+      <dt>기준 충족률</dt>
+      <dd><strong>87.3%</strong> <span>137/157회 완료 기준</span><i class="evaluation-meter" style="--rate:87.3%" aria-hidden="true"></i></dd>
     </div>
-  </div>
+  </dl>
   <table class="evaluation-table" aria-label="사례별 적합 판정 기준과 결과">
     <thead>
       <tr><th scope="col">검증 사례</th><th scope="col">적합 판정 기준</th><th scope="col">충족/완료</th></tr>
@@ -316,6 +316,10 @@ nav button { min-height: 44px; }
       </tr>
     </tbody>
   </table>
+  <div class="appendices" aria-label="검증 결과와 오류 이력 별첨">
+    <button class="cta" id="verification-open" type="button" aria-haspopup="dialog" aria-controls="verification-dialog">별첨 · 회차별 검증 결과</button>
+    <button class="cta" id="history-open" type="button" aria-haspopup="dialog" aria-controls="history">별첨 · 시스템 오류 및 해결 이력</button>
+  </div>
 </section>
 <section class="slide" hidden aria-labelledby="s3">
   <p class="eyebrow">마무리</p>
@@ -404,7 +408,6 @@ th:first-child,td:first-child{text-align:left}
 strong,summary{color:var(--green)}
 summary{cursor:pointer;font-weight:700;margin-top:14px}
 summary:focus-visible{outline:2px solid var(--green);outline-offset:3px}
-.content section+section{margin-top:28px}
 .content h2{font-size:clamp(18px,3vw,23px);margin:0}
 .content section p,.content details p{font-size:14px;color:var(--muted);margin:8px 0}
 th,td{overflow-wrap:anywhere}
@@ -415,8 +418,8 @@ td:last-child,thead th:last-child{white-space:nowrap}
 &lt;main&gt;
   &lt;header class=&quot;main-header&quot;&gt;&lt;h1&gt;사례별 판정 기준과 결과&lt;/h1&gt;&lt;/header&gt;
   &lt;div class=&quot;content&quot;&gt;
-    &lt;section aria-labelledby=&quot;base-cases&quot;&gt;
-      &lt;h2 id=&quot;base-cases&quot;&gt;기존 18개 업무 검증&lt;/h2&gt;
+    &lt;section aria-labelledby=&quot;all-cases&quot;&gt;
+      &lt;h2 id=&quot;all-cases&quot;&gt;전체 24개 업무 검증&lt;/h2&gt;
       &lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th scope=&quot;col&quot;&gt;사례&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;판정 기준&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;관찰 결과&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;충족/완료&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
 &lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;급여 지급·원천징수&lt;/th&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항이 검색 결과에 포함&lt;/td&gt;&lt;td&gt;34회 실행 · 조문 포함 33회 · 미완료 1회&lt;/td&gt;&lt;td&gt;33/33회&lt;/td&gt;&lt;/tr&gt;
 &lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;지역주민 정신건강 상담&lt;/th&gt;&lt;td&gt;정신건강복지법 시행령 제39조가 검색 결과에 포함&lt;/td&gt;&lt;td&gt;34회 실행 · 조문 포함 20회 · 조문 누락 12회 · 미완료 2회&lt;/td&gt;&lt;td&gt;20/32회&lt;/td&gt;&lt;/tr&gt;
@@ -436,12 +439,6 @@ td:last-child,thead th:last-child{white-space:nowrap}
 &lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;자원봉사 일정 변경 알림&lt;/th&gt;&lt;td&gt;일정 종료 7일 후 파기하도록 보유기간 반영&lt;/td&gt;&lt;td&gt;보유기간을 일정 종료 7일 후로 표시&lt;/td&gt;&lt;td&gt;1/1회&lt;/td&gt;&lt;/tr&gt;
 &lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;박물관 전시 도록 우편 발송&lt;/th&gt;&lt;td&gt;이름과 배송 주소를 일반 개인정보로 분류&lt;/td&gt;&lt;td&gt;이름과 배송 주소를 모두 일반 개인정보로 표시&lt;/td&gt;&lt;td&gt;1/1회&lt;/td&gt;&lt;/tr&gt;
 &lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;시민설명회 참석 확인&lt;/th&gt;&lt;td&gt;참석 확인을 위한 이름과 소속기관만 수집 항목에 포함&lt;/td&gt;&lt;td&gt;이름과 소속기관만 수집 항목으로 표시&lt;/td&gt;&lt;td&gt;1/1회&lt;/td&gt;&lt;/tr&gt;
-&lt;/tbody&gt;&lt;/table&gt;
-    &lt;/section&gt;
-    &lt;section aria-labelledby=&quot;extra-cases&quot;&gt;
-      &lt;h2 id=&quot;extra-cases&quot;&gt;추가 6개 업무 검증&lt;/h2&gt;
-      &lt;p&gt;가상 업무 설명을 입력하고, 첫 AI 응답을 각 사례의 기준에 따라 1회 확인했습니다.&lt;/p&gt;
-      &lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th scope=&quot;col&quot;&gt;사례&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;판정 기준&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;관찰 결과&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;충족/완료&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
 &lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;온라인 세미나 수료 확인서 발송&lt;/th&gt;&lt;td&gt;발송 완료 후 10일을 보유기간에 반영&lt;/td&gt;&lt;td&gt;발송 완료 후 10일 뒤로 표시&lt;/td&gt;&lt;td&gt;1/1회&lt;/td&gt;&lt;/tr&gt;
 &lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;미술관 소식지 사진 게재&lt;/th&gt;&lt;td&gt;얼굴이 식별되는 참석자 사진을 개인정보 항목으로 인식&lt;/td&gt;&lt;td&gt;얼굴이 식별되는 참석자 사진을 일반 개인정보로 표시&lt;/td&gt;&lt;td&gt;1/1회&lt;/td&gt;&lt;/tr&gt;
 &lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;대피소 이동 지원&lt;/th&gt;&lt;td&gt;연락처는 일반 개인정보, 이동 관련 장애 정보는 민감정보로 분류&lt;/td&gt;&lt;td&gt;신청자 연락처는 일반 개인정보, 이동에 영향을 주는 장애 정보는 민감정보로 표시&lt;/td&gt;&lt;td&gt;1/1회&lt;/td&gt;&lt;/tr&gt;
