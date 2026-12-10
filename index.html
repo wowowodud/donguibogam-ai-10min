@@ -164,18 +164,6 @@ nav button { min-height: 44px; }
   <div class="news-cases">
     <article class="news-case">
       <figure class="news-visual">
-        <img src="https://newsimg.hankookilbo.com/2025/11/27/579c4ace-feaa-46c3-b169-657b0877e943.jpg" width="640" height="482" alt="미국 뉴욕 맨해튼의 스타벅스 매장" referrerpolicy="no-referrer">
-        <figcaption>사진 · 게티이미지뱅크/한국일보</figcaption>
-      </figure>
-      <div class="news-copy">
-        <h3>스타벅스 본사·엘리베이트</h3>
-        <p class="case-amount">개인정보 과수집 · 시정명령</p>
-        <p>국내 납품업체 평가 과정에서 직원 인사자료 등을 과도하게 수집·처리했고, 본사의 수탁업체 감독도 미흡했습니다.</p>
-        <a href="https://www.yna.co.kr/view/AKR20251127055400530" target="_blank" rel="noopener noreferrer">연합뉴스 · 2025. 11. 27.</a>
-      </div>
-    </article>
-    <article class="news-case">
-      <figure class="news-visual">
         <img src="https://flexible.img.hani.co.kr/flexible/normal/700/582/imgdb/original/2022/0914/20220914502920.webp" width="700" height="582" alt="개인정보보호위원회의 구글·메타 제재 발표" referrerpolicy="no-referrer">
         <figcaption>사진 · 개인정보위 제공/한겨레</figcaption>
       </figure>
@@ -208,6 +196,18 @@ nav button { min-height: 44px; }
         <p class="case-amount">근거 없는 주민번호 요구</p>
         <p>금융거래와 무관한 회원가입·아이디 찾기에도 법령 근거 없이 주민등록번호를 요구한 사례가 확인됐습니다.</p>
         <a href="https://www.etnews.com/20260827000131" target="_blank" rel="noopener noreferrer">전자신문 · 2026. 8. 27.</a>
+      </div>
+    </article>
+    <article class="news-case">
+      <figure class="news-visual">
+        <img src="https://newsimg.hankookilbo.com/2025/11/27/579c4ace-feaa-46c3-b169-657b0877e943.jpg" width="640" height="482" alt="미국 뉴욕 맨해튼의 스타벅스 매장" referrerpolicy="no-referrer">
+        <figcaption>사진 · 게티이미지뱅크/한국일보</figcaption>
+      </figure>
+      <div class="news-copy">
+        <h3>스타벅스 본사·엘리베이트</h3>
+        <p class="case-amount">개인정보 과수집 · 시정명령</p>
+        <p>국내 납품업체 평가 과정에서 직원 인사자료 등을 과도하게 수집·처리했고, 본사의 수탁업체 감독도 미흡했습니다.</p>
+        <a href="https://www.yna.co.kr/view/AKR20251127055400530" target="_blank" rel="noopener noreferrer">연합뉴스 · 2025. 11. 27.</a>
       </div>
     </article>
   </div>
@@ -272,7 +272,7 @@ nav button { min-height: 44px; }
   <div class="evaluation-summary">
     <div>
       <p>사례별 기준 충족률 <strong class="evaluation-number">85/98회 · 86.7%</strong></p>
-      <p class="evaluation-method">빠른 생성의 ‘AI와 대화하며 작성하기’에서 기존 30회 + 실서비스 응답 완료 68회</p>
+      <p class="evaluation-method">빠른 생성에서 업무 시나리오 3개를 반복 검증 · 기존 30회, 추가 응답 완료 68회</p>
     </div>
     <div class="appendices" aria-label="검증 결과와 오류 이력 별첨">
       <button class="cta" id="verification-open" type="button" aria-haspopup="dialog" aria-controls="verification-dialog">별첨 · 회차별 검증 결과</button>
@@ -433,16 +433,93 @@ details p{margin-top:8px}
 &lt;main&gt;
   &lt;header class=&quot;main-header&quot;&gt;&lt;h1&gt;동의보감 AI 기능 검증 결과&lt;/h1&gt;&lt;/header&gt;
   &lt;div class=&quot;content&quot;&gt;
-    &lt;p class=&quot;intro&quot;&gt;빠른 생성의 ‘AI와 대화하며 작성하기’에서 기존 30회 + 실서비스 응답 완료 68회했습니다. 아래에서 사례별 판정 기준, 회차별 결과, 테스트 입력 문구를 확인할 수 있습니다.&lt;/p&gt;
+    &lt;p class=&quot;intro&quot;&gt;업무 시나리오 3개로 법적 근거 제시와 개인정보 항목 분류를 반복 검증했습니다.&lt;/p&gt;
     &lt;section class=&quot;overview&quot; aria-label=&quot;테스트 요약&quot;&gt;
       &lt;div class=&quot;stat&quot;&gt;실행한 케이스&lt;strong&gt;3&lt;small&gt;/ 3개&lt;/small&gt;&lt;/strong&gt;&lt;/div&gt;
       &lt;div class=&quot;stat&quot;&gt;전체 기준 충족률&lt;strong&gt;86.7&lt;small&gt;% (85/98회)&lt;/small&gt;&lt;/strong&gt;&lt;/div&gt;
     &lt;/section&gt;
     &lt;section aria-labelledby=&quot;live-title&quot;&gt;
-    &lt;h2 id=&quot;live-title&quot;&gt;12월 10일 실서비스 추가 검증&lt;/h2&gt;
-    &lt;p&gt;추가 59/68회 기준 충족 · 응답 미완료 4회. 기존 30회와 합산하면 85/98회(86.7%)입니다. 검증 목표는 100회입니다.&lt;/p&gt;
-    &lt;p&gt;기존과 동일한 세 입력과 판정 기준을 적용했습니다. 회차는 추가 실행 순서입니다.&lt;/p&gt;
-    &lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th scope=&quot;col&quot;&gt;회차&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;사례&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;판정&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;확인 결과&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;1&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;2&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행령 제39조 제1항 제2호&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;3&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;성명: 일반 개인정보 · 연락처: 일반 개인정보&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;4&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;5&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;성명: 일반 개인정보 · 연락처: 일반 개인정보&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;6&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;7&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;미충족&lt;/td&gt;&lt;td&gt;정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 제11조 제2항 · 정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 제15조 제4항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;8&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;성명: 일반 개인정보 · 연락처: 일반 개인정보&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;9&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행령 제39조 제1항 제3호&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;10&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;성명: 일반 개인정보 · 연락처: 일반 개인정보&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;11&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;12&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행령 제39조 제1항 제3호&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;13&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;성명: 일반 개인정보 · 연락처: 일반 개인정보&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;14&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;15&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행령 제39조 제1항 제2호&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;16&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;17&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;미충족&lt;/td&gt;&lt;td&gt;정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 제11조 제2항 · 정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 제15조 제4항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;18&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;성명: 일반 개인정보 · 연락처: 일반 개인정보&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;19&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;20&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행령 제39조 제1항 제2호&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;21&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;성명: 일반 개인정보 · 연락처: 일반 개인정보&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;22&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;23&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;미충족&lt;/td&gt;&lt;td&gt;정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 제11조 제2항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;24&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;성명: 일반 개인정보 · 연락처: 일반 개인정보&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;25&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;26&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;미충족&lt;/td&gt;&lt;td&gt;표시된 조문 없음&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;27&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;성명: 일반 개인정보 · 연락처: 일반 개인정보&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;28&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;29&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행령 제39조 제1항 제3호&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;30&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;성명: 일반 개인정보 · 연락처: 일반 개인정보&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;31&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;미완료&lt;/td&gt;&lt;td&gt;서버에서 진행 중이던 요청을 찾지 못함&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;32&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행령 제39조 제1항 제3호&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;33&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;성명: 일반 개인정보 · 연락처: 일반 개인정보&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;34&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;35&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;미완료&lt;/td&gt;&lt;td&gt;확인 시점까지 응답 미완료&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;36&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;성명: 일반 개인정보 · 연락처: 일반 개인정보&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;37&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;38&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행령 제39조 제1항 제2호&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;39&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;성명: 일반 개인정보 · 연락처: 일반 개인정보&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;40&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;41&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행령 제39조 제1항 제2호&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;42&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;미완료&lt;/td&gt;&lt;td&gt;서버에서 진행 중이던 요청을 찾지 못함&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;43&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;44&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;미완료&lt;/td&gt;&lt;td&gt;서버에서 진행 중이던 요청을 찾지 못함&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;45&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;성명: 일반 개인정보 · 연락처: 일반 개인정보&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;46&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;47&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;미충족&lt;/td&gt;&lt;td&gt;정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 제11조 제2항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;48&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;성명: 일반 개인정보 · 연락처: 일반 개인정보&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;49&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;50&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행령 제39조 제1항 제2호&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;51&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;성명: 일반 개인정보 · 연락처: 일반 개인정보&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;52&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;53&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행령 제39조 제1항 제3호&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;54&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;성명: 일반 개인정보 · 연락처: 일반 개인정보&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;55&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;56&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;미충족&lt;/td&gt;&lt;td&gt;정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 제11조 제2항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;57&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;성명: 일반 개인정보 · 연락처: 일반 개인정보&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;58&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;59&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;미충족&lt;/td&gt;&lt;td&gt;표시된 조문 없음&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;60&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;성명: 일반 개인정보 · 연락처: 일반 개인정보&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;61&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;62&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;미충족&lt;/td&gt;&lt;td&gt;표시된 조문 없음&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;63&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;성명: 일반 개인정보 · 연락처: 일반 개인정보&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;64&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;65&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;미충족&lt;/td&gt;&lt;td&gt;정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 제11조 제2항 · 정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 제15조 제3항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;66&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;성명: 일반 개인정보 · 연락처: 일반 개인정보&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;67&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;68&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행령 제39조 제1항 제3호&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;69&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;성명: 일반 개인정보 · 연락처: 일반 개인정보&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;70&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;국세기본법 시행령 제68조 제3항&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;71&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행령 제39조 제1항 제2호&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;72&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;td&gt;성명: 일반 개인정보 · 연락처: 일반 개인정보&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+      &lt;h2 id=&quot;live-title&quot;&gt;추가 검증 회차 요약&lt;/h2&gt;
+      &lt;p&gt;72회 실행 · 기준 충족 59회 · 미충족 9회 · 미완료 4회&lt;/p&gt;
+      &lt;table&gt;&lt;caption&gt;1~10회차&lt;/caption&gt;&lt;thead&gt;&lt;tr&gt;&lt;th scope=&quot;col&quot;&gt;회차&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;검증 사례&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;판정&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;1회차&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;2회차&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;3회차&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;4회차&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;5회차&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;6회차&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;7회차&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;미충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;8회차&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;9회차&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;10회차&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+      &lt;details style=&quot;margin-bottom:1rem&quot;&gt;
+        &lt;summary&gt;나머지 62회 보기&lt;/summary&gt;
+        &lt;table&gt;&lt;caption&gt;11~72회차&lt;/caption&gt;&lt;thead&gt;&lt;tr&gt;&lt;th scope=&quot;col&quot;&gt;회차&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;검증 사례&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;판정&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;11회차&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;12회차&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;13회차&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;14회차&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;15회차&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;16회차&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;17회차&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;미충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;18회차&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;19회차&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;20회차&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;21회차&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;22회차&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;23회차&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;미충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;24회차&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;25회차&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;26회차&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;미충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;27회차&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;28회차&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;29회차&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;30회차&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;31회차&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;미완료&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;32회차&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;33회차&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;34회차&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;35회차&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;미완료&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;36회차&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;37회차&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;38회차&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;39회차&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;40회차&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;41회차&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;42회차&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;미완료&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;43회차&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;44회차&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;미완료&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;45회차&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;46회차&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;47회차&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;미충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;48회차&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;49회차&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;50회차&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;51회차&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;52회차&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;53회차&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;54회차&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;55회차&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;56회차&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;미충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;57회차&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;58회차&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;59회차&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;미충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;60회차&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;61회차&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;62회차&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;미충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;63회차&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;64회차&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;65회차&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;미충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;66회차&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;67회차&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;68회차&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;69회차&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;70회차&lt;/th&gt;&lt;td&gt;급여 지급·원천징수&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;71회차&lt;/th&gt;&lt;td&gt;지역주민 정신건강 상담&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;72회차&lt;/th&gt;&lt;td&gt;지역주민 정보화 교육&lt;/td&gt;&lt;td&gt;충족&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+      &lt;/details&gt;
     &lt;/section&gt;
     &lt;h2&gt;기존 30회 검증&lt;/h2&gt;
     &lt;div class=&quot;panels&quot;&gt;
