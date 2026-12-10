@@ -88,7 +88,7 @@ nav button { min-height: 44px; }
 .audience-slide, .stack-slide { gap: var(--section-gap); padding-block: clamp(24px, 3.5vw, 52px); }
 .audience-slide h2, .stack-slide h2 { margin: 0; font-size: clamp(30px, 4.65vw, 70px); }
 .audience-list { display: grid; margin: 0; padding: 0; list-style: none; border-top: 2px solid var(--section-accent); }
-.audience-list li { display: grid; gap: 4px var(--section-gap); align-items: baseline; padding: clamp(13px, 1.55vw, 24px) 0; border-bottom: 1px solid var(--section-line); }
+.audience-list li { display: grid; gap: 4px var(--section-gap); padding: clamp(13px, 1.55vw, 24px) 0; border-bottom: 1px solid var(--section-line); }
 .audience-list h3 { color: var(--section-accent); font-size: clamp(19px, 2.15vw, 31px); line-height: 1.25; }
 .audience-list p { font-size: clamp(15px, 1.48vw, 21px); }
 .stack-layout { display: grid; gap: var(--section-gap); }
@@ -103,7 +103,8 @@ nav button { min-height: 44px; }
 .stack-tools dd span { display: block; margin-top: 3px; color: var(--muted); font-size: clamp(13px, 1.12vw, 16px); }
 .stack-source { color: var(--muted); font-size: clamp(13px, 1.12vw, 16px); }
 @media (min-width: 680px) {
-  .audience-list li { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
+  .audience-list { grid-auto-rows: 1fr; }
+  .audience-list li { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); align-items: center; }
   .stack-tools { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 761px) {
