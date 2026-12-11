@@ -28,6 +28,10 @@
 .slide { min-height: calc(100dvh - var(--pitch-nav-height)); }
 .grid .card li + li { margin-top: .4em; }
 .title-slide .cover { flex: 1; }
+.title-slide .cover .rule { font-size: clamp(15px, 1.8vw, 17px); letter-spacing: -.025em; }
+@media (min-width: 681px) {
+  .title-slide .cover { grid-template-columns: minmax(0, 1.8fr) minmax(17rem, 1fr); gap: clamp(16px, 3.3vw, 35px); }
+}
 .cover-team { align-self: flex-end; margin-top: clamp(20px, 4vh, 42px); padding-top: 10px; border-top: 2px solid var(--mint); text-align: right; }
 .cover-team p { color: var(--muted); font-size: clamp(12px, 1.4vw, 21px); letter-spacing: -.025em; white-space: nowrap; }
 .cover-team strong { color: var(--mint); }
