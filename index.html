@@ -48,6 +48,7 @@
 .evaluation-rates strong { color: var(--mint); font-size: clamp(33px, 4.4vw, 62px); font-weight: 800; line-height: 1.05; font-variant-numeric: tabular-nums; }
 .evaluation-rates .evaluation-count { display: grid; align-content: center; text-align: center; }
 .evaluation-count dd { justify-content: center; }
+.evaluation-count dd span { flex-basis: 100%; }
 .evaluation-rates dd span { color: var(--muted); font-size: clamp(12px, 1.15vw, 16px); }
 .evaluation-meter { display: block; flex-basis: 100%; height: 6px; margin-top: 6px; border-radius: 4px; background: var(--line); overflow: hidden; }
 .evaluation-meter::before { content: ""; display: block; width: var(--rate); height: 100%; background: var(--mint); border-radius: inherit; }
@@ -242,20 +243,20 @@ nav button { min-height: 44px; }
     </div>
     <div>
       <dt>기준 충족률</dt>
-      <dd><strong>81.5%</strong> <span>159/195회 완료 기준</span><i class="evaluation-meter" style="--rate:81.5%" aria-hidden="true"></i></dd>
+      <dd><strong>81.5%</strong> <span>완료 195회 중 사례별 기준 충족 159회</span><i class="evaluation-meter" style="--rate:81.5%" aria-hidden="true"></i></dd>
     </div>
     <div class="evaluation-count">
       <dt>시스템 오류 수정</dt>
-      <dd><strong>16건</strong></dd>
+      <dd><strong>16건</strong><span>개발 기간 · 2026년 11월 24일~12월 9일</span></dd>
     </div>
   </dl>
   <div class="evaluation-review">
     <section aria-labelledby="planned-title">
       <h3 id="planned-title">검증에서 확인한 개선 과제</h3>
       <dl>
-        <div><dt>정신건강 상담 근거 조회 보강</dt><dd>관련 시행령을 우선 조회하고 적용 요건 확인</dd></div>
-        <div><dt>아동 동의 절차 안내 강화</dt><dd>만 14세 미만 아동의 동의 절차를 첫 응답에서 안내</dd></div>
-        <div><dt>건강정보 분류 점검</dt><dd>알레르기·복용약 등 건강정보의 민감정보 분류 확인</dd></div>
+        <div><dt>정신건강 상담 근거 조회 보강 <strong>조문 누락 12/32회</strong></dt><dd>관련 시행령을 우선 조회하고 적용 요건 확인</dd></div>
+        <div><dt>아동 동의 절차 안내 강화 <strong>안내 누락 3/3회</strong></dt><dd>만 14세 미만 아동의 동의 절차를 첫 응답에서 안내</dd></div>
+        <div><dt>건강정보 분류 점검 <strong>분류 오류 3/3회</strong></dt><dd>알레르기·복용약 등 건강정보의 민감정보 분류 확인</dd></div>
       </dl>
     </section>
     <section aria-labelledby="resolved-title">
@@ -268,8 +269,8 @@ nav button { min-height: 44px; }
     </section>
   </div>
   <details class="review-disclosure" id="system-history">
-    <summary>시스템 오류 수정 내역 16건</summary>
-    <p class="history-source">개선 기록 기간 · 2026년 11월 24~30일</p>
+    <summary>시스템 오류 수정 내역</summary>
+    <p class="history-source">개발 및 개선 기간 · 2026년 11월 24일~12월 9일</p>
     <div class="review-table history-table">
       <table aria-label="시스템 오류 및 해결 상세 내역">
           <thead><tr><th scope="col">번호</th><th scope="col">일자</th><th scope="col">발생 오류 및 문제점</th><th scope="col">해결 및 개선 조치</th></tr></thead>
@@ -281,6 +282,7 @@ nav button { min-height: 44px; }
     <summary>회차별 검증 결과</summary>
 
       <h2 id="all-cases">전체 24개 업무 검증</h2>
+      <p>사례마다 정한 판정 기준에 따라 완료된 응답을 판정했습니다. 예를 들어 급여 지급은 지정 조문의 포함 여부, 시설 대관은 보유기간 60일의 반영 여부를 확인했습니다.</p>
       <p>추가 실행한 업무는 ‘회차별 근거’를 펼쳐 각 응답의 판정을 확인할 수 있습니다.</p>
       <div class="review-table verification-table"><table><caption>완료 응답이 모두 기준을 충족한 사례</caption><thead><tr><th scope="col">사례</th><th scope="col">판정 기준</th><th scope="col">관찰 결과</th><th scope="col">충족/완료</th></tr></thead><tbody>
 <tr><th scope="row">급여 지급·원천징수</th><td>국세기본법 시행령 제68조 제3항이 검색 결과에 포함</td><td>34회 실행 · 조문 포함 33회 · 미완료 1회</td><td>33/33회</td></tr>
