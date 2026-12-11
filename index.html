@@ -69,6 +69,9 @@
 }
 .closing-slide h2 { margin: 0; font-size: clamp(30px, 4.7vw, 70px); text-wrap: balance; }
 .closing-slide .sub { max-width: 36em; font-size: clamp(16px, 1.85vw, 27px); text-wrap: pretty; }
+.closing-signoff { display: flex; flex-wrap: wrap; align-items: center; gap: .35em .85em; }
+.closing-click { display: inline-flex; align-items: center; gap: .25em; color: var(--mint); font-weight: 800; }
+.closing-click img { width: auto; height: 1.85em; }
 nav button { min-height: 44px; }
 .context-slide { gap: clamp(9px, 1.15vw, 17px); padding-block: clamp(18px, 2.8vh, 34px); }
 .context-slide .eyebrow, .context-slide h2 { margin: 0; }
@@ -324,7 +327,10 @@ nav button { min-height: 44px; }
 <section class="slide closing-slide" hidden aria-labelledby="s3">
   <p class="eyebrow">마무리</p>
   <h2 id="s3">담당자의 부담은 덜고,<br><span class="accent">국민의 개인정보는 더 안전하게.</span></h2>
-  <p class="sub">개인정보 보호의 시작, 동의보감 AI</p>
+  <p class="sub closing-signoff">
+    <span>개인정보 보호의 시작, 동의보감 AI</span>
+    <span class="closing-click">딸깍딸깍 <img src="assets/closing-mouse.webp" width="138" height="160" alt=""></span>
+  </p>
 </section>
 </main>
 
