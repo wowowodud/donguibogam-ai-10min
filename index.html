@@ -64,9 +64,6 @@
 .review-disclosure summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 .review-disclosure h2 { margin: 10px 0 4px; font-size: clamp(18px, 1.8vw, 26px); }
 .review-disclosure p { margin: 4px 0; }
-.verified-examples { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; list-style: none; padding: 0; margin: 10px 0; }
-.verified-examples li { padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); font-size: 13px; }
-.verified-examples strong { display: block; color: var(--mint); font-size: clamp(17px, 3vw, 24px); }
 .run-observations summary { margin-top: 4px; font-size: 13px; }
 .run-observations ul { list-style: none; padding: 0; margin: 6px 0; }
 .run-observations li + li { margin-top: 4px; }
@@ -284,11 +281,6 @@ nav button { min-height: 44px; }
     <summary>회차별 검증 결과</summary>
 
       <h2 id="all-cases">전체 24개 업무 검증</h2>
-      <ul class="verified-examples" aria-label="기준 충족 대표 사례">
-        <li><strong>33/33회</strong>급여 지급·원천징수 기준 조문 확인</li>
-        <li><strong>20/20회</strong>시설 대관 보유기간 반영</li>
-        <li><strong>3/3회</strong>대피소 이동 지원의 항목 분류</li>
-      </ul>
       <p>추가 실행한 업무는 ‘회차별 근거’를 펼쳐 각 응답의 판정을 확인할 수 있습니다.</p>
       <div class="review-table verification-table"><table><caption>완료 응답이 모두 기준을 충족한 사례</caption><thead><tr><th scope="col">사례</th><th scope="col">판정 기준</th><th scope="col">관찰 결과</th><th scope="col">충족/완료</th></tr></thead><tbody>
 <tr><th scope="row">급여 지급·원천징수</th><td>국세기본법 시행령 제68조 제3항이 검색 결과에 포함</td><td>34회 실행 · 조문 포함 33회 · 미완료 1회</td><td>33/33회</td></tr>
